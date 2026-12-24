@@ -20,8 +20,6 @@ MyWallet 是一个处于早期开发阶段的独立 Android 加密钱包项目�
 
 ## Contributing / 参与贡献
 
-[Directory guide / 目录说明](docs/DIRECTORY_STRUCTURE.md)
-
 Before submitting changes, review the [project guidelines (中文)](docs/PROJECT_GUIDELINES.md) for documentation, testing, and review requirements.
 
 提交改动前，请阅读[项目规范](docs/PROJECT_GUIDELINES.md)，了解文档维护、安全边界和提交前检查要求。
